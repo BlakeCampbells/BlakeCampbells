@@ -1,6 +1,6 @@
-[![Blake Campbell — Senior Software Engineer](./linkedin-header.png)](https://blakecampbell.com/)
+# Blake Campbell — Senior Software Engineer
 
-# Hi, I'm Blake
+[![Blake Campbell's portfolio](./linkedin-header.png)](https://blakecampbell.com/)
 
 I'm a senior software engineer based in Pittsburgh with 10+ years building production software. I work across frontend development, backend services, testing, and delivery with React, Vue, TypeScript, Node.js, and Ruby on Rails.
 
