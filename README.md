@@ -10,7 +10,7 @@ Currently on contract with **Argonne National Laboratory**, modernizing legacy a
 
 ## Selected experience
 
-- **[Argonne National Laboratory](https://blakecampbell.com/work/argonne-national-laboratory/)** — Modernize 5+ legacy applications with React, TypeScript, and Rails. Build shared components and Playwright end-to-end tests, with release pipelines requiring at least 80% test coverage per application.
+- **[Argonne National Laboratory](https://blakecampbell.com/work/argonne-national-laboratory/)** — Modernize legacy applications with React, TypeScript, and Ruby on Rails. Build shared React components, write Playwright end-to-end tests, and help add coverage checks before deployment.
 - **[Apple](https://blakecampbell.com/work/apple/)** — Built tools to explore and classify millions of chatbot conversations across 26 locales and seven languages. Worked with business and data science teams from design through delivery, including automated classification and human review workflows.
 - **[BenefitMany](https://blakecampbell.com/work/benefitmany/)** — Co-founded a software consultancy for small businesses and nonprofits. Led an eight-person remote team through requirements, planning, development, and delivery of internal tools and customer-facing applications.
 
