@@ -16,7 +16,7 @@ Currently on contract with **Argonne National Laboratory**, modernizing legacy a
 
 ## Selected projects
 
-- **[uses.tech](https://uses.tech/)** — Core maintainer since 2021 of an open-source developer directory with 1,000+ contributors. Review pull requests, handle issues, and keep entries current. [Source](https://github.com/wesbos/awesome-uses)
+- **[uses.tech](https://uses.tech/)** — Core maintainer since 2021 of an open-source developer directory with 1,000+ contributors. Review pull requests, handle issues, and keep entries current. [Case study](https://blakecampbell.com/work/uses-tech/) · [Source](https://github.com/wesbos/awesome-uses) · [Linux validation fix](https://github.com/wesbos/awesome-uses/pull/2246)
 - **[Award Went To](https://awardwentto.com/)** — Built interactive Academy Awards visualizations, historical timelines, prediction sheets, and Oscar bingo with Nuxt, TypeScript, and Cloudflare. [Case study](https://blakecampbell.com/work/awardwentto/)
 - **[SnapRemark](https://apps.apple.com/us/app/snapremark/id6738997529)** — Designed, built, and published a native iOS party game in Swift, taking it from an idea to the App Store. [Case study](https://blakecampbell.com/work/snapremark-ios-application/)
 - **[AI Plays Pokémon](https://aiplayspokemon.com/)** — Train and evaluate reinforcement learning agents for Pokémon Red and Crystal with Python, PyBoy, and recurrent PPO. Track verified gameplay milestones and evaluate checkpoints on held-out seeds. [Case study](https://blakecampbell.com/work/ai-plays-pokemon/)
